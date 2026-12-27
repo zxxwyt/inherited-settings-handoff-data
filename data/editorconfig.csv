@@ -1,0 +1,9 @@
+project,source,cs_files,nested_cs,groups,tested_keys,no_local,no_parent,unequal,ordinary,boundary
+dotnet/runtime,https://github.com/dotnet/runtime/commit/39af09b99dce41f861f8e5bc8fd86533f40409ea,33350,4916,8,32,28,0,2,2,0
+dotnet/aspnetcore,https://github.com/dotnet/aspnetcore/commit/1882df3d4c3d632e12b07a1306ae21c6bf5f6bf8,10814,1222,6,24,24,0,0,0,0
+dotnet/roslyn,https://github.com/dotnet/roslyn/commit/0cafd59c80ae01a855028d5902e0964710b5b829,18313,8645,32,128,121,1,1,0,5
+dotnet/efcore,https://github.com/dotnet/efcore/commit/ecb621fd06f08d2028a2296f7a0175f42cf1bc30,5955,5758,2,8,8,0,0,0,0
+dotnet/sdk,https://github.com/dotnet/sdk/commit/e638cb5f69b0dc854fe5437f479663de1c73dff2,6302,2710,34,136,121,12,0,0,3
+dotnet/winforms,https://github.com/dotnet/winforms/commit/5724ce5ef9cb9782b0afcdb01e89acc6739e70ca,4450,1226,2,8,8,0,0,0,0
+dotnet/wpf,https://github.com/dotnet/wpf/commit/4d8df4924e8be3d2279e022346649e8f862166ab,4542,4212,2,8,8,0,0,0,0
+dotnet/maui,https://github.com/dotnet/maui/commit/a3ea27d1ccb760aa74739e5471e426ce7298e7ac,10397,2655,2,8,8,0,0,0,0

@@ -1,0 +1,5 @@
+shape,m,k,q,bits,extra_slots,build_us,encode_us,decode_us,scan_queries,binary_queries
+balanced,128,1,1,127,28820,2656.0,145.97,158.17,87,82
+chain,128,1,1,13,33540,2418.0,77.72,56.58,0,0
+star,128,1,1,127,58940,8534.0,186.23,229.7,0,0
+twins,128,1,1,22,29960,2397.0,75.52,58.16,1042,327
